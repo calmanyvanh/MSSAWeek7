@@ -1,0 +1,32 @@
+C:\Users\calma\source\repos\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.exe
+C:\Users\calma\source\repos\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.deps.json
+C:\Users\calma\source\repos\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.runtimeconfig.json
+C:\Users\calma\source\repos\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.runtimeconfig.dev.json
+C:\Users\calma\source\repos\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.dll
+C:\Users\calma\source\repos\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.pdb
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.AssemblyInfoInputs.cache
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.AssemblyInfo.cs
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.csproj.CoreCompileInputs.cache
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.dll
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\refint\Assignment7.2.2.dll
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.pdb
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.genruntimeconfig.cache
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\ref\Assignment7.2.2.dll
+C:\Users\calma\source\repos\Assignment7.2.2\obj\Debug\net10.0\Assignme.E08F7D19.Up2Date
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.exe
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.deps.json
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.runtimeconfig.json
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.runtimeconfig.dev.json
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.dll
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\bin\Debug\net10.0\Assignment7.2.2.pdb
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.AssemblyInfoInputs.cache
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.AssemblyInfo.cs
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.csproj.CoreCompileInputs.cache
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.dll
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\refint\Assignment7.2.2.dll
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.pdb
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignment7.2.2.genruntimeconfig.cache
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\ref\Assignment7.2.2.dll
+C:\MSSA Assignments\MSSAWeek7\Assignment7.2.2\obj\Debug\net10.0\Assignme.E08F7D19.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\calma\source\repos\Assignment7.2.3\bin\Debug\net10.0\Assignment7.2.3.exe
+C:\Users\calma\source\repos\Assignment7.2.3\bin\Debug\net10.0\Assignment7.2.3.deps.json
+C:\Users\calma\source\repos\Assignment7.2.3\bin\Debug\net10.0\Assignment7.2.3.runtimeconfig.json
+C:\Users\calma\source\repos\Assignment7.2.3\bin\Debug\net10.0\Assignment7.2.3.runtimeconfig.dev.json
+C:\Users\calma\source\repos\Assignment7.2.3\bin\Debug\net10.0\Assignment7.2.3.dll
+C:\Users\calma\source\repos\Assignment7.2.3\bin\Debug\net10.0\Assignment7.2.3.pdb
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.AssemblyInfoInputs.cache
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.AssemblyInfo.cs
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.csproj.CoreCompileInputs.cache
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.dll
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\refint\Assignment7.2.3.dll
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.pdb
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignment7.2.3.genruntimeconfig.cache
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\ref\Assignment7.2.3.dll
+C:\Users\calma\source\repos\Assignment7.2.3\obj\Debug\net10.0\Assignme.2E485E54.Up2Date
